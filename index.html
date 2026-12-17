@@ -3,24 +3,42 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Protótipo — Agenda e gestão de clientes</title>
+<title>Lêga Criativo — protótipo de agenda e gestão de clientes</title>
 <meta name="robots" content="noindex">
-<link rel="icon" href="data:,">
+<meta name="theme-color" content="#0b0b0c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34'%3E%3Crect width='34' height='34' rx='9' fill='%23ff8200'/%3E%3Cpath d='M11 8v18h5V8zM18 14l8 5-8 5z' fill='%230b0b0c'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-painel" viewBox="0 0 24 24"><path d="M3 3h8v8H3zM13 3h8v5h-8zM13 11h8v10h-8zM3 14h8v7H3z"/></symbol>
+  <symbol id="i-agenda" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M8 14h.01M12 14h.01M16 14h.01M8 17h.01M12 17h.01"/></symbol>
+  <symbol id="i-clientes" viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"/><path d="M2 21c0-4 3-6 7-6s7 2 7 6M16 4a4 4 0 0 1 0 8M18 15c2.500.6 4 2.6 4 6"/></symbol>
+  <symbol id="i-fin" viewBox="0 0 24 24"><path d="M4 6h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h11v2M15 11h6v5h-6a2.500 2.500 0 0 1 0-5z"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-8 8c-1.500 0-2.800-.3-4-1l-5 1 1.500-4.500A8 8 0 1 1 21 12z"/></symbol>
+  <symbol id="i-dados" viewBox="0 0 24 24"><path d="M4 21V4h11v17M15 9h5v12M2 21h20M8 8h3M8 12h3M8 16h3"/></symbol>
+  <symbol id="i-contratos" viewBox="0 0 24 24"><path d="M11 4H5a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h13a2 2 0 0 0 2-2v-6M18 3a2.100 2.100 0 0 1 3 3l-9 9-4 1 1-4z"/></symbol>
+  <symbol id="i-producao" viewBox="0 0 24 24"><path d="M3 10h18v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zM3 10 4 4l16 2M8 4.500l3 4.500M14 5.300l3 4"/></symbol>
+  <symbol id="i-relatorios" viewBox="0 0 24 24"><path d="M4 21v-5M9 21v-8M14 21v-6M19 21V11M3 12l6-6 4 3 7-6M15 3h5v5"/></symbol>
+  <symbol id="i-arquivos" viewBox="0 0 24 24"><path d="M3 19V5a1 1 0 0 1 1-1h5l2 3h8a1 1 0 0 1 1 1v2M3 19l3-9h16l-3 9z"/></symbol>
+  <symbol id="i-sino" viewBox="0 0 24 24"><path d="M6 9a6 6 0 0 1 12 0c0 7 2 8 2 8H4s2-1 2-8M10 21h4"/></symbol>
+</svg>
 <a class="skip" href="#conteudo">Ir para o conteúdo</a>
-<div class="faixa" role="note"><strong>PROTÓTIPO</strong> — dados fictícios, para validação. Nada aqui é real e nada é enviado a ninguém.</div>
+<div class="faixa" role="note"><strong>PROTÓTIPO</strong> dados fictícios, para validação</div>
 <div class="app">
-  <header class="topo">
-    <div class="marca" aria-label="Nome provisório"><span class="logo" aria-hidden="true">A</span> Agenda da Agência <small>nome provisório</small></div>
+  <header class="lado">
+    <a class="marca" href="#/painel" aria-label="Lêga Criativo, ir ao painel">
+      <svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="9" fill="#ff8200"/><path d="M11 8v18h5V8zM18 14l8 5-8 5z" fill="#0b0b0c"/></svg>
+      <span><b>LÊGA</b> <em>CRIATIVO</em></span>
+    </a>
     <nav id="menu" class="menu" aria-label="Principal">
-      <a href="#/painel" data-r="painel"><span aria-hidden="true">▦</span> Painel</a>
-      <a href="#/agenda" data-r="agenda"><span aria-hidden="true">▤</span> Agenda</a>
-      <a href="#/clientes" data-r="clientes"><span aria-hidden="true">☰</span> Clientes</a>
-      <a href="#/financeiro" data-r="financeiro"><span aria-hidden="true">$</span> Financeiro</a>
-      <a href="#/feedback" data-r="feedback"><span aria-hidden="true">✎</span> Feedback</a>
+      <a href="#/painel" data-r="painel"><svg class="ic"><use href="#i-painel"/></svg><span>Painel</span></a>
+      <a href="#/agenda" data-r="agenda"><svg class="ic"><use href="#i-agenda"/></svg><span>Agenda</span></a>
+      <a href="#/clientes" data-r="clientes"><svg class="ic"><use href="#i-clientes"/></svg><span>Clientes</span></a>
+      <a href="#/financeiro" data-r="financeiro"><svg class="ic"><use href="#i-fin"/></svg><span>Financeiro</span></a>
+      <a href="#/feedback" data-r="feedback"><svg class="ic"><use href="#i-fb"/></svg><span>Feedback</span></a>
     </nav>
+    <p class="slogan">Transformando ideias em vídeos que conectam</p>
   </header>
   <main id="conteudo" tabindex="-1"></main>
 </div>
